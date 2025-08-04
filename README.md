@@ -4,11 +4,8 @@ This is a full-stack web application that allows users to rate and review variou
 - A **Node.js/Express.js backend**
 - A **MySQL database**
 ---
-## 📁 Project Structure
-rating-system/
-├── client/ # React frontend application
-├── backend-app/ # Node.js Express backend server
-└── database/ # MySQL dump file (rating_platform.sql)
+**📁 Project Structure**
+<pre> rating-system/ ├── client/ # React frontend application ├── backend-app/ # Node.js + Express backend server └── database/ # MySQL dump file (rating_platform.sql) </pre>
 ---
 ## 🧑‍💻 Features
 - 🔐 User authentication (login, signup)
