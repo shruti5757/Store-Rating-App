@@ -42,6 +42,7 @@ rating-system/
 📂 **Notes**
 _Make sure to configure the backend .env file for database connection_
 _Use npm run dev if you’re using nodemon for backend development_
+
 ---
 👩‍💻 Developed by
 Shrutika Shinde
